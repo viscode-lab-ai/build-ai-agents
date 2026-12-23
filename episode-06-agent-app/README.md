@@ -137,7 +137,7 @@ list, the list becomes empty again and the chat disappears. So we keep it in `st
 | Problem | Fix |
 |---|---|
 | The app says "Is the Ollama app open?" | Open Ollama, wait a moment, and ask again |
-| `Port 8501 is not available` | The app is already running in another terminal. Stop it there with Control and C |
+| The address ends in 8502, not 8501 | The app is already running in another terminal. Stop the old one there with Control and C |
 | `No module named ...` | Run `uv pip install -r requirements.txt` inside this folder |
 | `Failed to connect to Ollama` | Open Ollama, then try again |
 | `model 'qwen3.5:4b' not found` | Run `ollama pull qwen3.5:4b` |
