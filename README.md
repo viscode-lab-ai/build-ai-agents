@@ -1,4 +1,4 @@
-# Build AI Agents on a Mac
+# Build AI Agents
 
 The code for the YouTube playlist by **Viscode Lab AI**. Every episode has its own folder,
 with its own steps, so you can start with any episode.
