@@ -7,6 +7,7 @@ with its own steps, so you can start with any episode.
 |---|---|---|
 | 1 | Your first AI agent, with a calculator and a file reader | [episode-01-first-ai-agent](episode-01-first-ai-agent) |
 | 2 | An agent with a memory, on Windows, Mac or Linux | [episode-02-agent-memory](episode-02-agent-memory) |
+| 3 | An agent that searches Wikipedia and shows its source | [episode-03-agent-search](episode-03-agent-search) |
 
 More episodes are coming. Each new one will be added to this table.
 
