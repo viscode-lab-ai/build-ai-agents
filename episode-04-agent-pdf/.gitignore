@@ -1,0 +1,7 @@
+# Your own data. It is personal, so never upload it.
+memory.txt
+
+.venv/
+__pycache__/
+*.mp4
+*.wav
