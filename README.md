@@ -9,6 +9,7 @@ with its own steps, so you can start with any episode.
 | 2 | An agent with a memory, on Windows, Mac or Linux | [episode-02-agent-memory](episode-02-agent-memory) |
 | 3 | An agent that searches Wikipedia and shows its source | [episode-03-agent-search](episode-03-agent-search) |
 | 4 | An agent that answers from your PDF files, with the page number | [episode-04-agent-pdf](episode-04-agent-pdf) |
+| 5 | An expense tracker: type a sentence, and Python does the maths | [episode-05-agent-expenses](episode-05-agent-expenses) |
 
 More episodes are coming. Each new one will be added to this table.
 
