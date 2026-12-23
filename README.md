@@ -11,6 +11,7 @@ with its own steps, so you can start with any episode.
 | 4 | An agent that answers from your PDF files, with the page number | [episode-04-agent-pdf](episode-04-agent-pdf) |
 | 5 | An expense tracker: type a sentence, and Python does the maths | [episode-05-agent-expenses](episode-05-agent-expenses) |
 | 6 | An app screen: chat with your agent in the browser | [episode-06-agent-app](episode-06-agent-app) |
+| 7 | Safety: your agent asks before it saves anything | [episode-07-agent-safe](episode-07-agent-safe) |
 
 More episodes are coming. Each new one will be added to this table.
 

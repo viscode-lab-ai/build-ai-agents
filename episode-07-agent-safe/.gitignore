@@ -1,0 +1,10 @@
+# Your own data. It is personal, so never upload it.
+memory.txt
+expenses.csv
+activity.log
+.streamlit/secrets.toml
+
+.venv/
+__pycache__/
+*.mp4
+*.wav
