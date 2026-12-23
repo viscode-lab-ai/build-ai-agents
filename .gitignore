@@ -1,0 +1,10 @@
+# Python
+.venv/
+__pycache__/
+
+# Model files are large. Download them with Ollama, never commit them.
+**/models/*
+!**/models/README.md
+
+# macOS
+.DS_Store

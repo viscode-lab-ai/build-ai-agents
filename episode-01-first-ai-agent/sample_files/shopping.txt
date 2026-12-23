@@ -1,0 +1,4 @@
+Shopping list
+Rice: 240 rupees
+Dal: 160 rupees
+Milk: 60 rupees

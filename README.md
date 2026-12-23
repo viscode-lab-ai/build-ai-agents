@@ -1,0 +1,24 @@
+# Build AI Agents on a Mac
+
+The code for the YouTube playlist by **Viscode Lab AI**. Every episode has its own folder,
+with its own steps, so you can start with any episode.
+
+| Episode | What you build | Code |
+|---|---|---|
+| 1 | Your first AI agent, with a calculator and a file reader | [episode-01-first-ai-agent](episode-01-first-ai-agent) |
+
+More episodes are coming. Each new one will be added to this table.
+
+## How to use this repo
+
+1. Click the green **Code** button on this page, choose **Download ZIP**, and open the ZIP file.
+2. Open the folder of the episode you are watching.
+3. Follow the steps in that folder's `README.md`.
+
+AI model files are not stored here, because they are very large. Each episode's `models`
+folder has the download links.
+
+## Licence
+
+The code is free to use and change under the [MIT licence](LICENSE).
+AI models have their own licences.
