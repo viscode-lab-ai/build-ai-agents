@@ -10,6 +10,7 @@ with its own steps, so you can start with any episode.
 | 3 | An agent that searches Wikipedia and shows its source | [episode-03-agent-search](episode-03-agent-search) |
 | 4 | An agent that answers from your PDF files, with the page number | [episode-04-agent-pdf](episode-04-agent-pdf) |
 | 5 | An expense tracker: type a sentence, and Python does the maths | [episode-05-agent-expenses](episode-05-agent-expenses) |
+| 6 | An app screen: chat with your agent in the browser | [episode-06-agent-app](episode-06-agent-app) |
 
 More episodes are coming. Each new one will be added to this table.
 
