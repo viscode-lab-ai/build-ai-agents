@@ -12,6 +12,7 @@ with its own steps, so you can start with any episode.
 | 5 | An expense tracker: type a sentence, and Python does the maths | [episode-05-agent-expenses](episode-05-agent-expenses) |
 | 6 | An app screen: chat with your agent in the browser | [episode-06-agent-app](episode-06-agent-app) |
 | 7 | Safety: your agent asks before it saves anything | [episode-07-agent-safe](episode-07-agent-safe) |
+| 8 | A team: three agents search, write and check a note | [episode-08-agent-team](episode-08-agent-team) |
 
 More episodes are coming. Each new one will be added to this table.
 
